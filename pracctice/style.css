@@ -1,0 +1,25 @@
+#p1 {
+    background-color: bisque;
+}   
+
+#p2{
+    background-color: rgb(241, 152, 43);
+    /* font-weight: 1000; */
+    /* text-decoration: red dotted line-through ; */
+    font-size: 48px;
+    border-color:rgb(104, 29, 29);
+    border-width: 42px;
+    border-style: dotted;
+    border-top-width:  80px;
+}
+
+#p3 {
+    background-color: rgb(48, 37, 24);
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+}
+
+.grd {
+    background: linear-gradient(red, white, green);
+    background-repeat: no-repeat;
+}

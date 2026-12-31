@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<!--when clicking on button -- all thhe paras go red-->
+
+<body>
+    <h1> Examplee 3 </h1>
+
+    <button id=btn> Clickkk MEEE </button>
+    <BR>
+    <p class="paras"> 1. Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, sit?</p>
+    <P class="paras"> 2. pARA 2</p>
+    <p class="paras"> 3. paraaaaaa 3 </p>
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click",  function(){
+            let paras = document.querySelectorAll("p");
+            let last_para = paras[paras.length-1];
+            last_para.remove();
+            })
+     
+    </script>
+</body>
+</html>

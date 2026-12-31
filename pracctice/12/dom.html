@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, reiciendis. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem earum atque saepe excepturi. Quas iusto harum voluptatem accusantium ut deserunt sint voluptas id delectus alias officiis animi nemo nobis at magni unde iure non quia, in laudantium minus quod deleniti. Quo fuga obcaecati laborum atque veritatis, hic illum repudiandae eveniet?</p>
+
+    <button id="btn"> Click here </button>
+    <script>
+        // function change_look() {
+            
+        // }
+        let btn = document.getElementById("btn")
+        btn.addEventListener("mouseover", function() {
+            document.querySelector("p").innerHTML = "new para !"
+        });
+
+        btn.addEventListener("mouseout", function() {
+            console.log(event)
+            console.log("Event:", event.type)
+            document.querySelector("p").innerHTML = "new old para"
+        });
+
+        btn.addEventListener("click", function() {
+            document.querySelector("p").innerHTML = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, reiciendis. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem earum atque sae"
+        })
+    </script>
+    </script>
+</body>
+</html>

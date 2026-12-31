@@ -1,0 +1,59 @@
+
+
+/* button{
+        margin: 40px;
+        font-size: 20px;
+        padding: 15px 30px;
+        background-color: transparent;
+        font-weight: 600;
+        border: 2px solid black;
+        border-radius: 10px;
+}
+
+button:hover{
+    background-color: black;
+    color: white
+} */
+ 
+
+
+
+
+
+
+body{
+    box-sizing: border-box;
+    height: 100%;
+    width: 100%;    
+    margin: 0;
+}
+
+#parent{
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;    
+    height: 100vh;
+    width: 100vw;
+}
+
+.child{
+    background-color: beige;
+    width: 60px;
+    height: 60px;
+    border: 2px solid black;
+    background-image: url('https://plus.unsplash.com/premium_photo-1797141378394-0b0a98868192?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+/* nav .part1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: rgb(154, 10, 10);
+} */
